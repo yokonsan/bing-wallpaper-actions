@@ -2,6 +2,6 @@
 
 Today's wallpaper.
 
-![20261213.jpg](papers/20261213.jpg)
+![20261214.jpg](papers/20261214.jpg)
 
 Enjoy it.
